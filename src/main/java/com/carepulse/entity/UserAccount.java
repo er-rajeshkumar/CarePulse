@@ -29,7 +29,7 @@ public class UserAccount {
 	private Long id;
 
 	@Column(name = "username", nullable = false, unique = true)
-	private String userName;
+	private String username;
 	
 	@Enumerated(EnumType.STRING)
 	@Column(name = "role", nullable = false)
@@ -69,11 +69,11 @@ public class UserAccount {
 	}
 
 	public String getUsername() {
-		return userName;
+		return username;
 	}
 
 	public void setUsername(String username) {
-		this.userName = username;
+		this.username = username;
 	}
 
 	public Role getRole() {
